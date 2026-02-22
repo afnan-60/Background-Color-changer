@@ -1,0 +1,87 @@
+.double {
+    justify-content: center;
+    display: flex;
+    margin-top: 5rem;
+}
+.container {
+    box-shadow: 0px 0px 10px black;
+    border-radius: 20px;
+    height: 12rem;
+    width: 27rem;
+    gap: 40px;
+}
+h1 {
+    font-size: 1.2rem;
+    font-weight: 3rem;
+    justify-content: center;
+    display: flex;
+    gap: 6px;
+    margin-top: 1.8rem;
+    color: grey;
+}
+#color {
+    color: darkorange;
+    font-weight:bolder;
+}
+.in1 {
+    justify-content: center;
+    display: flex;
+}
+#userinput {
+    border: none;
+    outline: none;
+    justify-content: center;
+    display: flex;
+    border-radius: 20px;
+    box-shadow: 0px 0px 10px black;
+    height: 2.3rem;
+    width: 18rem;
+    padding-left: 2rem;
+    margin-top: 1rem;
+}
+#apply {
+    border: none;
+    outline: none;
+    border-radius: 28px;
+    background-color: darkorange;
+    height: 3rem;
+    width: 6rem;
+    color: white;
+    margin-top: 1rem;
+    cursor: pointer;
+}
+#apply:hover {
+    background-color: grey;
+}
+.button {
+    justify-content: center;
+    display: flex;
+}
+h2 {
+     color: darkorange;
+     font-size:x-large;
+     margin-top: 2rem;
+     justify-content: center;
+     display: flex;
+}
+#ptag {
+    font-size:5mm;
+    color: grey;
+    font-weight: 600;
+    justify-content: center;
+    display: flex;
+}
+#btns {
+    background-color: darkorange;
+    border: none;
+    outline: none;
+    height:3rem;
+    width: 9rem;
+    margin-left: 35rem;
+    border-radius: 30px;
+    color: white;
+    cursor: pointer;
+}
+#btns:hover {
+    background-color: grey;
+}
